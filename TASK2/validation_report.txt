@@ -1,0 +1,32 @@
+DATA VALIDATION REPORT
+Run: 2026-12-26 12:26
+
+Input rows: 215
+Blank values per column: {'order_id': 1, 'customer_name': 0, 'email': 55, 'order_date': 0, 'amount': 1, 'quantity': 37, 'status': 49}
+Invalid emails blanked: 56
+Missing/invalid quantities set to 1: 72
+Exact duplicates removed: 15
+Rows failing 'missing order_id': 1
+Rows failing 'bad order_date': 1
+Rows failing 'bad amount': 1
+Rows failing 'unknown status': 0
+Repeated order IDs removed (first kept): 0
+Rejected rows: 3
+Clean rows: 197
+
+Schema checks:
+  [PASS] order_id is unique and present
+  [PASS] order_id matches ORD-0000
+  [PASS] no null values
+  [PASS] amount_usd is positive
+  [PASS] quantity is positive
+  [PASS] order_date not in the future
+
+Column types:
+order_id                 string
+customer_name            string
+email                    string
+order_date       datetime64[us]
+quantity                  int64
+status                 category
+amount_usd              float64
