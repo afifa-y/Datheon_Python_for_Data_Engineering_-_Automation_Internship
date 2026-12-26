@@ -1,0 +1,216 @@
+Order ID, Customer Name,Email,Order Date,Amount,Quantity,Status
+ORD-0001,John  Smith, User@Example.COM ,24/11/2026,USD 227.11,-1,Shipped
+ORD-0002,maria garcia,user@example.com,2026-10-07,$178.44,2,shipped 
+ORD-0003,  SARA AHMED ,,16/09/2026,£1206.03,,PENDING
+ORD-0004,  SARA AHMED ,,04 Jan 2026,€1518.82,2,shipped 
+ORD-0005,maria garcia,user@example.com,22 Jun 2026,€208.91,,PENDING
+ORD-0006,ali khan,,2026-01-23,"Rs 409,027",3,
+ORD-0007,ali khan,user@example.com,05/07/2026,€1156.82,1,shipped 
+ORD-0008,maria garcia,bad-email,21/02/2026,€763.35,3,shipped 
+ORD-0009,ali khan, User@Example.COM ,17/05/2026,USD 1405.13,5,cancelled
+ORD-0010,  SARA AHMED ,bad-email,2026-05-19,USD 1979.1,1,PENDING
+ORD-0011,  SARA AHMED ,bad-email,25/07/2026,,5,cancelled
+ORD-0012,  SARA AHMED ,bad-email,"March 15, 2026","Rs 149,363",5,PENDING
+ORD-0013,  SARA AHMED ,,2026-04-23,"$1,994.66",1,shipped 
+ORD-0014,maria garcia,user@example.com,"November 18, 2026",£324.16,,cancelled
+ORD-0015,ali khan,user@example.com,28 Sep 2026,€506.57,1,PENDING
+ORD-0016,ali khan,bad-email,11/08/2026,"Rs 89,746",1,PENDING
+ORD-0017,  SARA AHMED , User@Example.COM ,24 Nov 2026,USD 1017.79,,
+ORD-0018,maria garcia,user@example.com,2026-01-01,€1199.89,3,shipped 
+ORD-0019,ali khan,user@example.com,"January 30, 2026",$485.54,,shipped 
+ORD-0020,  SARA AHMED ,bad-email,"March 07, 2026",USD 1321.2,,shipped 
+ORD-0021,John  Smith,,31/02/2026,$800.99,2,shipped 
+ORD-0022,  SARA AHMED , User@Example.COM ,2026-02-02,$679.48,-1,Shipped
+ORD-0023,ali khan,bad-email,2026-04-28,"Rs 39,049",2,PENDING
+ORD-0024,  SARA AHMED ,,06/09/2026,£432.4,5,shipped 
+ORD-0025,maria garcia,bad-email,"February 18, 2026",£198.38,5,Shipped
+ORD-0026,John  Smith,user@example.com,20/02/2026,USD 125.92,2,
+ORD-0027,  SARA AHMED ,bad-email,"August 18, 2026",USD 284.66,1,cancelled
+ORD-0028,ali khan,user@example.com,09/10/2026,USD 200.33,5,cancelled
+ORD-0029,maria garcia,user@example.com,04/09/2026,£431.43,1,cancelled
+ORD-0030,maria garcia,bad-email,"May 16, 2026","Rs 518,952",-1,cancelled
+,  SARA AHMED ,user@example.com,2026-03-21,€383.85,1,Shipped
+ORD-0032,  SARA AHMED ,user@example.com,2026-10-27,USD 956.19,1,
+ORD-0033,  SARA AHMED ,,2026-02-04,"Rs 378,574",2,
+ORD-0034,ali khan,,01 Nov 2026,€84.28,2,PENDING
+ORD-0035,  SARA AHMED ,bad-email,"May 03, 2026",€534.9,1,Shipped
+ORD-0036,ali khan,user@example.com,23/08/2026,"Rs 348,379",3,shipped 
+ORD-0037,  SARA AHMED ,bad-email,28 Jun 2026,USD 1762.32,5,
+ORD-0038,ali khan,bad-email,2026-06-04,USD 1225.3,3,Shipped
+ORD-0039,  SARA AHMED ,bad-email,24 Feb 2026,"Rs 416,114",2,PENDING
+ORD-0040,John  Smith,,15 Apr 2026,"$1,376.56",1,cancelled
+ORD-0041,John  Smith, User@Example.COM ,22 May 2026,USD 92.95,-1,cancelled
+ORD-0042,ali khan,user@example.com,2026-10-10,USD 1412.81,,Shipped
+ORD-0043,  SARA AHMED ,,09/07/2026,"$1,167.11",3,PENDING
+ORD-0044,  SARA AHMED , User@Example.COM ,2026-01-21,€1798.35,,cancelled
+ORD-0045,  SARA AHMED , User@Example.COM ,14/11/2026,£1500.21,1,shipped 
+ORD-0046,maria garcia, User@Example.COM ,20 Jun 2026,USD 1565.86,-1,Shipped
+ORD-0047,maria garcia, User@Example.COM ,15/07/2026,£1744.97,3,PENDING
+ORD-0048,  SARA AHMED ,,27 Apr 2026,€449.73,1,PENDING
+ORD-0049,maria garcia,bad-email,2026-06-29,"$1,284.76",3,shipped 
+ORD-0050,John  Smith,user@example.com,2026-10-25,"Rs 539,073",5,PENDING
+ORD-0051,ali khan,,10/06/2026,€875.61,1,cancelled
+ORD-0052,  SARA AHMED ,bad-email,"January 01, 2026","$1,042.24",-1,PENDING
+ORD-0053,ali khan,bad-email,16 Nov 2026,£631.26,3,cancelled
+ORD-0054,  SARA AHMED ,,"June 01, 2026",USD 1111.05,,
+ORD-0055,ali khan,bad-email,04 Jun 2026,USD 815.12,5,
+ORD-0056,maria garcia,,"November 07, 2026",USD 1311.14,,cancelled
+ORD-0057,John  Smith,bad-email,2026-03-28,USD 1319.41,-1,PENDING
+ORD-0058,  SARA AHMED ,user@example.com,2026-04-26,USD 1614.09,5,
+ORD-0059,  SARA AHMED ,,"February 07, 2026",£913.56,2,shipped 
+ORD-0060,ali khan,,03/01/2026,USD 1785.86,-1,
+ORD-0061,  SARA AHMED ,user@example.com,"August 26, 2026",USD 105.19,5,
+ORD-0062,maria garcia,,"October 14, 2026",USD 1192.93,-1,cancelled
+ORD-0063,  SARA AHMED ,bad-email,"August 19, 2026",USD 522.09,3,cancelled
+ORD-0064,  SARA AHMED ,bad-email,09 Feb 2026,€1428.52,,Shipped
+ORD-0065,maria garcia, User@Example.COM ,12/03/2026,$305.91,5,cancelled
+ORD-0066,maria garcia,user@example.com,19/06/2026,£1087.51,5,
+ORD-0067,maria garcia,,2026-01-11,€1714.18,3,cancelled
+ORD-0068,  SARA AHMED ,,03/08/2026,€1078.75,5,cancelled
+ORD-0069,maria garcia, User@Example.COM ,"January 15, 2026",USD 780.77,,
+ORD-0070,ali khan,user@example.com,"January 14, 2026",USD 1814.32,5,shipped 
+ORD-0071,John  Smith, User@Example.COM ,"January 26, 2026",€524.01,3,cancelled
+ORD-0072,maria garcia,bad-email,2026-05-23,£1505.26,1,
+ORD-0073,John  Smith, User@Example.COM ,2026-01-27,"$1,999.82",1,shipped 
+ORD-0074,  SARA AHMED , User@Example.COM ,13/04/2026,£1679.26,-1,Shipped
+ORD-0075,maria garcia,bad-email,16 Oct 2026,USD 1895.78,,
+ORD-0076,  SARA AHMED ,bad-email,2026-02-28,"Rs 435,873",1,PENDING
+ORD-0077,maria garcia,,22/10/2026,"$1,356.31",,shipped 
+ORD-0078,John  Smith,user@example.com,2026-02-22,€1395.9,,cancelled
+ORD-0079,John  Smith,user@example.com,"July 09, 2026",£142.57,1,cancelled
+ORD-0080,maria garcia, User@Example.COM ,"July 05, 2026",USD 1272.99,-1,
+ORD-0081,maria garcia,,"May 19, 2026","Rs 345,450",3,PENDING
+ORD-0082,ali khan,bad-email,"May 06, 2026",USD 1662.31,5,
+ORD-0083,John  Smith,user@example.com,"November 09, 2026",€1338.04,2,cancelled
+ORD-0084,John  Smith,bad-email,19 Apr 2026,"Rs 199,606",-1,PENDING
+ORD-0085,  SARA AHMED ,user@example.com,12/10/2026,£25.25,5,
+ORD-0086,maria garcia,,2026-05-04,"$1,382.77",3,shipped 
+ORD-0087,John  Smith,bad-email,"July 27, 2026","Rs 387,834",,PENDING
+ORD-0088,John  Smith,bad-email,"August 06, 2026",€1993.28,3,PENDING
+ORD-0089,  SARA AHMED ,bad-email,2026-04-29,"Rs 68,799",-1,shipped 
+ORD-0090,maria garcia,bad-email,09 Apr 2026,$436.69,2,PENDING
+ORD-0091,John  Smith,user@example.com,27/04/2026,€724.96,1,Shipped
+ORD-0092,  SARA AHMED ,,2026-10-11,$587.81,,PENDING
+ORD-0093,John  Smith, User@Example.COM ,2026-08-29,€960.03,5,Shipped
+ORD-0094,ali khan,user@example.com,03/02/2026,USD 804.41,,PENDING
+ORD-0095,ali khan,,13/02/2026,"Rs 556,604",5,cancelled
+ORD-0096,maria garcia,bad-email,2026-08-15,"Rs 167,502",-1,Shipped
+ORD-0097,John  Smith,user@example.com,17/04/2026,USD 1252.9,2,
+ORD-0098,maria garcia,,"February 08, 2026",€317.28,1,shipped 
+ORD-0099,maria garcia,user@example.com,28/05/2026,€1415.38,-1,
+ORD-0100,  SARA AHMED , User@Example.COM ,12 Apr 2026,USD 853.15,1,Shipped
+ORD-0101,John  Smith,,2026-03-26,£1586.29,-1,PENDING
+ORD-0102,maria garcia,,2026-07-26,"Rs 527,979",1,cancelled
+ORD-0103,ali khan,user@example.com,15/06/2026,"Rs 338,635",,Shipped
+ORD-0104,  SARA AHMED ,,"May 18, 2026",€1154.61,2,
+ORD-0105,maria garcia,user@example.com,"August 12, 2026",€1271.4,5,PENDING
+ORD-0106,  SARA AHMED ,bad-email,"June 14, 2026",£1341.92,3,cancelled
+ORD-0107,ali khan,bad-email,09 Oct 2026,€78.21,1,cancelled
+ORD-0108,ali khan,,"September 21, 2026","$1,650.73",2,
+ORD-0109,maria garcia,,2026-07-05,USD 1247.15,3,
+ORD-0110,maria garcia,,2026-03-09,"$1,855.71",-1,
+ORD-0111,John  Smith,user@example.com,"May 03, 2026","$1,421.02",2,Shipped
+ORD-0112,  SARA AHMED ,,25 Aug 2026,"Rs 530,429",-1,PENDING
+ORD-0113,maria garcia, User@Example.COM ,"August 01, 2026","Rs 467,676",2,cancelled
+ORD-0114,  SARA AHMED ,user@example.com,08 Apr 2026,£1844.13,3,
+ORD-0115,John  Smith,bad-email,"May 17, 2026",USD 1642.0,5,
+ORD-0116,maria garcia,,05 Sep 2026,USD 693.52,-1,shipped 
+ORD-0117,maria garcia,user@example.com,20 Oct 2026,£769.03,-1,cancelled
+ORD-0118,  SARA AHMED ,,2026-07-17,USD 1976.89,,
+ORD-0119,maria garcia,user@example.com,"June 19, 2026","$1,740.05",-1,shipped 
+ORD-0120,  SARA AHMED ,user@example.com,"July 29, 2026",€1742.51,3,
+ORD-0121,John  Smith,,23 Jul 2026,£1301.42,,Shipped
+ORD-0122,John  Smith, User@Example.COM ,2026-11-13,£141.5,1,Shipped
+ORD-0123,John  Smith,user@example.com,2026-08-16,€336.9,1,PENDING
+ORD-0124,  SARA AHMED , User@Example.COM ,"July 03, 2026","Rs 210,787",-1,shipped 
+ORD-0125,maria garcia, User@Example.COM ,"March 29, 2026","Rs 99,193",2,shipped 
+ORD-0126,maria garcia,bad-email,2026-08-25,£1277.62,3,
+ORD-0127,John  Smith,bad-email,"March 22, 2026",€152.35,5,PENDING
+ORD-0128,maria garcia,user@example.com,12/04/2026,£1998.75,,PENDING
+ORD-0129,John  Smith,user@example.com,"October 22, 2026",€595.27,1,
+ORD-0130,maria garcia,bad-email,26/01/2026,"Rs 510,070",3,shipped 
+ORD-0131,John  Smith, User@Example.COM ,2026-11-22,$384.31,3,cancelled
+ORD-0132,  SARA AHMED ,user@example.com,18 Jan 2026,€1161.25,-1,cancelled
+ORD-0133,John  Smith,bad-email,31/03/2026,€405.59,5,PENDING
+ORD-0134,maria garcia,user@example.com,23/06/2026,USD 1609.44,-1,cancelled
+ORD-0135,maria garcia,user@example.com,13 Oct 2026,"Rs 205,722",1,cancelled
+ORD-0136,John  Smith,,08 Jul 2026,"$1,347.29",-1,shipped 
+ORD-0137,John  Smith, User@Example.COM ,2026-08-30,£54.92,-1,PENDING
+ORD-0138,ali khan,user@example.com,29 Jul 2026,£237.77,1,Shipped
+ORD-0139,  SARA AHMED ,,"May 01, 2026",€1775.08,-1,
+ORD-0140,  SARA AHMED ,,2026-08-03,£1176.74,,cancelled
+ORD-0141,John  Smith, User@Example.COM ,"May 24, 2026",£70.27,2,PENDING
+ORD-0142,John  Smith,bad-email,2026-02-20,£1961.95,3,shipped 
+ORD-0143,maria garcia,user@example.com,04/03/2026,"Rs 531,518",1,Shipped
+ORD-0144,  SARA AHMED , User@Example.COM ,2026-06-20,"Rs 137,458",2,
+ORD-0145,  SARA AHMED ,bad-email,21/04/2026,"Rs 455,571",1,PENDING
+ORD-0146,John  Smith, User@Example.COM ,2026-03-16,"$1,975.12",2,Shipped
+ORD-0147,  SARA AHMED ,bad-email,2026-07-03,USD 1581.02,3,Shipped
+ORD-0148,ali khan,user@example.com,"March 06, 2026",£1484.73,3,
+ORD-0149,  SARA AHMED ,user@example.com,31 Oct 2026,£222.56,-1,Shipped
+ORD-0150,maria garcia,,2026-02-01,£1997.18,-1,cancelled
+ORD-0151,John  Smith, User@Example.COM ,2026-02-07,USD 1799.04,3,
+ORD-0152,John  Smith,,21 Nov 2026,£1172.8,,
+ORD-0153,ali khan, User@Example.COM ,"August 09, 2026",£202.86,2,cancelled
+ORD-0154,maria garcia,,2026-06-23,€1655.7,5,PENDING
+ORD-0155,  SARA AHMED ,,2026-05-11,$751.73,1,Shipped
+ORD-0156,John  Smith, User@Example.COM ,2026-08-10,"Rs 55,342",,
+ORD-0157,maria garcia,bad-email,"June 18, 2026","$1,341.68",3,
+ORD-0158,  SARA AHMED , User@Example.COM ,"June 09, 2026",USD 706.53,1,PENDING
+ORD-0159,John  Smith, User@Example.COM ,"October 12, 2026","Rs 206,718",,
+ORD-0160,John  Smith,user@example.com,26/11/2026,€1115.7,-1,PENDING
+ORD-0161,  SARA AHMED , User@Example.COM ,"June 23, 2026",$705.29,2,Shipped
+ORD-0162,  SARA AHMED ,,"February 16, 2026",£1493.49,3,shipped 
+ORD-0163,John  Smith,user@example.com,2026-07-09,USD 626.72,2,
+ORD-0164,John  Smith,,"January 26, 2026",£1349.57,,cancelled
+ORD-0165,ali khan,bad-email,"August 01, 2026",$549.97,3,
+ORD-0166,John  Smith,user@example.com,07/09/2026,£1056.23,,Shipped
+ORD-0167,  SARA AHMED , User@Example.COM ,04 Jan 2026,€412.82,3,Shipped
+ORD-0168,maria garcia, User@Example.COM ,04/01/2026,£997.28,,shipped 
+ORD-0169,John  Smith,user@example.com,"September 14, 2026","$1,119.65",5,Shipped
+ORD-0170,John  Smith,,"August 24, 2026",£1842.72,3,Shipped
+ORD-0171,John  Smith, User@Example.COM ,"July 27, 2026",€46.61,1,cancelled
+ORD-0172,maria garcia,user@example.com,"February 24, 2026",€490.42,-1,PENDING
+ORD-0173,  SARA AHMED ,user@example.com,2026-04-24,"Rs 187,452",,shipped 
+ORD-0174,  SARA AHMED , User@Example.COM ,2026-06-28,USD 705.44,3,shipped 
+ORD-0175,ali khan, User@Example.COM ,"March 30, 2026",£1206.79,,
+ORD-0176,John  Smith,bad-email,18/08/2026,£1363.86,1,cancelled
+ORD-0177,John  Smith,user@example.com,15 Aug 2026,"Rs 354,091",1,PENDING
+ORD-0178,ali khan,bad-email,25 Aug 2026,$906.57,-1,Shipped
+ORD-0179,maria garcia,,2026-11-11,£1190.19,,shipped 
+ORD-0180,  SARA AHMED ,user@example.com,"June 14, 2026","$1,211.99",3,Shipped
+ORD-0181,ali khan, User@Example.COM ,"September 16, 2026",£1294.02,,
+ORD-0182,John  Smith,bad-email,"November 09, 2026",£321.7,3,
+ORD-0183,John  Smith,user@example.com,27 Jan 2026,"$1,579.51",,cancelled
+ORD-0184,  SARA AHMED ,bad-email,2026-05-26,"Rs 142,164",-1,shipped 
+ORD-0185,maria garcia, User@Example.COM ,2026-06-29,€623.91,,cancelled
+ORD-0186,  SARA AHMED ,user@example.com,"November 26, 2026","Rs 443,624",3,Shipped
+ORD-0187,  SARA AHMED ,bad-email,"July 05, 2026",USD 621.19,2,shipped 
+ORD-0188,ali khan,user@example.com,21 Mar 2026,"Rs 44,503",2,
+ORD-0189,  SARA AHMED , User@Example.COM ,"July 12, 2026",$312.73,5,PENDING
+ORD-0190,John  Smith,,02/05/2026,"Rs 543,012",2,PENDING
+ORD-0191,  SARA AHMED ,bad-email,"August 29, 2026",£1808.43,3,cancelled
+ORD-0192,  SARA AHMED , User@Example.COM ,15/09/2026,€1057.28,1,cancelled
+ORD-0193,ali khan,user@example.com,10 Jul 2026,"$1,111.31",2,PENDING
+ORD-0194,  SARA AHMED ,,2026-08-19,USD 1811.09,5,PENDING
+ORD-0195,maria garcia,bad-email,14/01/2026,£832.72,1,PENDING
+ORD-0196,ali khan,bad-email,25/04/2026,USD 61.23,1,PENDING
+ORD-0197,  SARA AHMED ,,"August 30, 2026","Rs 390,225",1,Shipped
+ORD-0198,  SARA AHMED ,,2026-01-10,€515.57,2,PENDING
+ORD-0199,maria garcia,,2026-03-04,$100.26,5,
+ORD-0200,  SARA AHMED , User@Example.COM ,02 Oct 2026,£37.79,1,
+ORD-0131,John  Smith, User@Example.COM ,2026-11-22,$384.31,3,cancelled
+ORD-0102,maria garcia,,2026-07-26,"Rs 527,979",1,cancelled
+ORD-0187,  SARA AHMED ,bad-email,"July 05, 2026",USD 621.19,2,shipped 
+ORD-0147,  SARA AHMED ,bad-email,2026-07-03,USD 1581.02,3,Shipped
+ORD-0088,John  Smith,bad-email,"August 06, 2026",€1993.28,3,PENDING
+ORD-0062,maria garcia,,"October 14, 2026",USD 1192.93,-1,cancelled
+ORD-0175,ali khan, User@Example.COM ,"March 30, 2026",£1206.79,,
+ORD-0133,John  Smith,bad-email,31/03/2026,€405.59,5,PENDING
+ORD-0058,  SARA AHMED ,user@example.com,2026-04-26,USD 1614.09,5,
+ORD-0180,  SARA AHMED ,user@example.com,"June 14, 2026","$1,211.99",3,Shipped
+ORD-0170,John  Smith,,"August 24, 2026",£1842.72,3,Shipped
+ORD-0182,John  Smith,bad-email,"November 09, 2026",£321.7,3,
+ORD-0046,maria garcia, User@Example.COM ,20 Jun 2026,USD 1565.86,-1,Shipped
+ORD-0140,  SARA AHMED ,,2026-08-03,£1176.74,,cancelled
+ORD-0161,  SARA AHMED , User@Example.COM ,"June 23, 2026",$705.29,2,Shipped

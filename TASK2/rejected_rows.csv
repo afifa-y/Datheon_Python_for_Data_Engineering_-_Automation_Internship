@@ -1,0 +1,4 @@
+Order ID, Customer Name,Email,Order Date,Amount,Quantity,Status,reason
+ORD-0011,  SARA AHMED ,bad-email,25/07/2026,,5,cancelled,bad amount; 
+ORD-0021,John  Smith,,31/02/2026,$800.99,2,shipped ,bad order_date; 
+,  SARA AHMED ,user@example.com,2026-03-21,€383.85,1,Shipped,missing order_id; 
